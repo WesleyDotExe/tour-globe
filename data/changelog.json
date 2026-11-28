@@ -1,13 +1,5 @@
 [
  {
-  "run": "2026-09-21T20:49:37+00:00",
-  "mode": "full",
-  "listed": 216,
-  "new": 1,
-  "parsed": 216,
-  "events": []
- },
- {
   "run": "2026-09-22T06:38:07+00:00",
   "mode": "full",
   "listed": 216,
@@ -5302,6 +5294,134 @@
     "name": "Ultimate South American Adventure",
     "from": "6 Apr - 25 Nov 2027",
     "to": "8 Apr - 25 Nov 2027"
+   }
+  ]
+ },
+ {
+  "run": "2026-11-28T23:30:21+00:00",
+  "mode": "full",
+  "listed": 219,
+  "new": 0,
+  "parsed": 219,
+  "events": [
+   {
+    "type": "price_up",
+    "id": 6180,
+    "name": "Japan Cherry Blossoms Cruise 2027",
+    "from": 5199,
+    "to": 5299
+   },
+   {
+    "type": "price_up",
+    "id": 5687,
+    "name": "Vietnam, Cambodia & Thailand",
+    "from": 4299,
+    "to": 4499
+   },
+   {
+    "type": "dates_changed",
+    "id": 6199,
+    "name": "Marvels of Europe for 2",
+    "from": "17 Feb - 11 Oct 2027",
+    "to": "20 Feb - 11 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6207,
+    "name": "Unbeatable Sri Lanka",
+    "from": "6 Mar - 19 Jun 2027",
+    "to": "11 Mar - 19 Jun 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6236,
+    "name": "Northern Lights & Arctic Lapland",
+    "from": "29 Mar - 22 Nov 2027",
+    "to": "11 Oct - 22 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6321,
+    "name": "Philippines Tropical Island Discovery",
+    "from": "22 Mar - 15 Apr 2027",
+    "to": "22 Mar - 1 Apr 2027"
+   },
+   {
+    "type": "price_down",
+    "id": 6360,
+    "name": "Unbelievable China",
+    "from": 1399,
+    "to": 1299
+   },
+   {
+    "type": "dates_changed",
+    "id": 6363,
+    "name": "Warriors of China",
+    "from": "11 Mar - 20 Nov 2027",
+    "to": "14 Mar - 20 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5900,
+    "name": "Croatia & Slovenia for 2",
+    "from": "23 Mar - 2 Nov 2027",
+    "to": "20 May - 2 Nov 2027"
+   },
+   {
+    "type": "price_up",
+    "id": 6425,
+    "name": "Highlights of Cambodia",
+    "from": 2199,
+    "to": 2299
+   },
+   {
+    "type": "dates_changed",
+    "id": 5428,
+    "name": "Grand Egypt & The Nile",
+    "from": "17 Feb - 17 Nov 2027",
+    "to": "10 Mar - 17 Nov 2027"
+   },
+   {
+    "type": "price_up",
+    "id": 5478,
+    "name": "Ancient Treasures of China & Mongolia",
+    "from": 4899,
+    "to": 4999
+   },
+   {
+    "type": "price_up",
+    "id": 4456,
+    "name": "Grand Italy & The Med",
+    "from": 7699,
+    "to": 7799
+   },
+   {
+    "type": "dates_changed",
+    "id": 5519,
+    "name": "India Wellness Retreat",
+    "from": "12 Feb - 24 Dec 2027",
+    "to": "19 Feb - 24 Dec 2027"
+   },
+   {
+    "type": "price_down",
+    "id": 5011,
+    "name": "Turkish Riviera Deluxe Cruise",
+    "from": 7399,
+    "to": 6399
+   },
+   {
+    "type": "price_up",
+    "id": 5055,
+    "name": "Grand South Korea",
+    "from": 3999,
+    "to": 4199
+   },
+   {
+    "type": "dates_changed",
+    "id": 5619,
+    "name": "Ultimate South American Adventure",
+    "from": "8 Apr - 25 Nov 2027",
+    "to": "12 Apr - 25 Nov 2027"
    }
   ]
  }
