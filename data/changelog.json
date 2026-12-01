@@ -1,13 +1,5 @@
 [
  {
-  "run": "2026-09-22T07:12:08+00:00",
-  "mode": "full",
-  "listed": 216,
-  "new": 1,
-  "parsed": 216,
-  "events": []
- },
- {
   "run": "2026-09-22T09:32:49+00:00",
   "mode": "full",
   "listed": 216,
@@ -5458,6 +5450,174 @@
     "name": "Luxury India for 2",
     "from": "5 Feb - 24 Dec 2027",
     "to": "12 Feb - 24 Dec 2027"
+   }
+  ]
+ },
+ {
+  "run": "2026-12-01T05:11:54+00:00",
+  "mode": "prices",
+  "listed": 221,
+  "new": 2,
+  "parsed": 2,
+  "events": [
+   {
+    "type": "new",
+    "id": 6433,
+    "name": "Antarctica & Falkland Islands Expedition",
+    "price": 20999
+   },
+   {
+    "type": "new",
+    "id": 4891,
+    "name": "Iconic European River Cruise",
+    "price": 9999
+   },
+   {
+    "type": "dates_changed",
+    "id": 6158,
+    "name": "Japan Cherry Blossoms",
+    "from": "14 Mar 2027 - 28 Mar 2028",
+    "to": "14 Mar - 28 Mar 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5684,
+    "name": "Vietnam & Cambodia Discovery",
+    "from": "23 Feb - 22 Dec 2027",
+    "to": "2 Mar - 22 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5701,
+    "name": "Highlights of Vietnam",
+    "from": "27 Feb - 18 Dec 2027",
+    "to": "1 Mar - 18 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6236,
+    "name": "Northern Lights & Arctic Lapland",
+    "from": "11 Oct - 22 Nov 2027",
+    "to": "29 Mar - 22 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6242,
+    "name": "Luxury Antarctic Circle",
+    "from": "11 Mar 2027 - 21 Feb 2028",
+    "to": "21 Dec 2027 - 21 Feb 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6243,
+    "name": "Best of Italy & the Med",
+    "from": "13 May - 24 Oct 2027",
+    "to": "27 May - 24 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5802,
+    "name": "Annapurna Base Camp",
+    "from": "6 Feb 2027 - 30 Dec 2028",
+    "to": "18 Mar 2027 - 30 Dec 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6321,
+    "name": "Philippines Tropical Island Discovery",
+    "from": "22 Mar - 1 Apr 2027",
+    "to": "22 Mar - 15 Apr 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6353,
+    "name": "South Italy, Croatia & Greek Islands",
+    "from": "28 Apr - 15 Sep 2027",
+    "to": "26 May - 15 Sep 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6360,
+    "name": "Unbelievable China",
+    "from": "26 Feb - 10 Nov 2027",
+    "to": "12 Mar - 10 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6363,
+    "name": "Warriors of China",
+    "from": "14 Mar - 20 Nov 2027",
+    "to": "22 Mar - 20 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6365,
+    "name": "Heart of China",
+    "from": "20 Apr 2027 - 5 Jun 2028",
+    "to": "10 May 2027 - 5 Jun 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5863,
+    "name": "Vietnam for 2",
+    "from": "1 Mar - 21 Dec 2027",
+    "to": "24 Feb - 21 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6377,
+    "name": "Ultimate Balkans",
+    "from": "4 May - 12 Oct 2027",
+    "to": "12 May - 12 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5870,
+    "name": "Highlights of Türkiye for 2",
+    "from": "8 Mar - 25 Oct 2027",
+    "to": "15 Mar - 25 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5887,
+    "name": "Vietnam Mountain Discovery",
+    "from": "17 Feb - 15 Dec 2027",
+    "to": "1 Mar - 15 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5385,
+    "name": "Highlights of Japan & South Korea",
+    "from": "24 Feb - 9 Nov 2027",
+    "to": "27 Apr - 9 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5901,
+    "name": "Luxury India for 2",
+    "from": "12 Feb - 24 Dec 2027",
+    "to": "12 Feb 2027 - 29 Dec 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6416,
+    "name": "Northern Japan Discovery",
+    "from": "5 Apr - 13 Dec 2027",
+    "to": "19 Apr - 13 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5921,
+    "name": "Taste of Italy for 2",
+    "from": "25 Feb - 11 Nov 2027",
+    "to": "11 Mar - 11 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5600,
+    "name": "All-Inclusive Japan & South Korea Cruise",
+    "from": "29 Aug - 11 Sep 2027",
+    "to": "11 May - 11 Sep 2027"
    }
   ]
  }
