@@ -1,13 +1,5 @@
 [
  {
-  "run": "2026-09-22T09:32:49+00:00",
-  "mode": "full",
-  "listed": 216,
-  "new": 1,
-  "parsed": 216,
-  "events": []
- },
- {
   "run": "2026-09-22T20:33:45+00:00",
   "mode": "full",
   "listed": 216,
@@ -5618,6 +5610,332 @@
     "name": "All-Inclusive Japan & South Korea Cruise",
     "from": "29 Aug - 11 Sep 2027",
     "to": "11 May - 11 Sep 2027"
+   }
+  ]
+ },
+ {
+  "run": "2026-12-02T13:39:43+00:00",
+  "mode": "prices",
+  "listed": 171,
+  "new": 1,
+  "parsed": 1,
+  "events": [
+   {
+    "type": "new",
+    "id": 5419,
+    "name": "Seabourn Ultimate Antarctica",
+    "price": 21499
+   },
+   {
+    "type": "removed",
+    "id": 6144,
+    "name": "Ultimate 5 Stans"
+   },
+   {
+    "type": "removed",
+    "id": 5896,
+    "name": "Incredible India for 2"
+   },
+   {
+    "type": "removed",
+    "id": 5897,
+    "name": "Magical Malaysia"
+   },
+   {
+    "type": "removed",
+    "id": 6412,
+    "name": "Unforgettable Top End Adventure"
+   },
+   {
+    "type": "removed",
+    "id": 6158,
+    "name": "Japan Cherry Blossoms"
+   },
+   {
+    "type": "removed",
+    "id": 5902,
+    "name": "India’s Ancient Heritage"
+   },
+   {
+    "type": "removed",
+    "id": 6416,
+    "name": "Northern Japan Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 5913,
+    "name": "Tropical South India"
+   },
+   {
+    "type": "removed",
+    "id": 5914,
+    "name": "Kenya, Tanzania & Victoria Falls"
+   },
+   {
+    "type": "removed",
+    "id": 5915,
+    "name": "Best of Laos for 2"
+   },
+   {
+    "type": "removed",
+    "id": 6431,
+    "name": "5-Star Nepal"
+   },
+   {
+    "type": "removed",
+    "id": 5922,
+    "name": "Luxury Egypt for 2"
+   },
+   {
+    "type": "removed",
+    "id": 5671,
+    "name": "Christmas Markets River Cruise"
+   },
+   {
+    "type": "removed",
+    "id": 6184,
+    "name": "Best of Taiwan 2027"
+   },
+   {
+    "type": "removed",
+    "id": 5421,
+    "name": "Wild Africa & Victoria Falls"
+   },
+   {
+    "type": "removed",
+    "id": 4912,
+    "name": "India, Nepal & Sri Lanka"
+   },
+   {
+    "type": "removed",
+    "id": 5682,
+    "name": "Georgia, Armenia & Azerbaijan"
+   },
+   {
+    "type": "removed",
+    "id": 5428,
+    "name": "Grand Egypt & The Nile"
+   },
+   {
+    "type": "removed",
+    "id": 5176,
+    "name": "Discover Kenya & Tanzania"
+   },
+   {
+    "type": "removed",
+    "id": 5691,
+    "name": "Amsterdam to Budapest 5-Star River Cruise"
+   },
+   {
+    "type": "removed",
+    "id": 6207,
+    "name": "Unbeatable Sri Lanka"
+   },
+   {
+    "type": "removed",
+    "id": 6213,
+    "name": "Japan Winter Wonderland"
+   },
+   {
+    "type": "removed",
+    "id": 5708,
+    "name": "Italian Alps & Christmas Markets"
+   },
+   {
+    "type": "removed",
+    "id": 5203,
+    "name": "Borneo Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 6243,
+    "name": "Best of Italy & the Med"
+   },
+   {
+    "type": "removed",
+    "id": 5478,
+    "name": "Ancient Treasures of China & Mongolia"
+   },
+   {
+    "type": "removed",
+    "id": 5490,
+    "name": "Langtang Adventure Trek"
+   },
+   {
+    "type": "removed",
+    "id": 5755,
+    "name": "African Great Migration"
+   },
+   {
+    "type": "removed",
+    "id": 6283,
+    "name": "Nashville to New Orleans"
+   },
+   {
+    "type": "removed",
+    "id": 6284,
+    "name": "Yellowstone & America's West"
+   },
+   {
+    "type": "removed",
+    "id": 5519,
+    "name": "India Wellness Retreat"
+   },
+   {
+    "type": "removed",
+    "id": 6051,
+    "name": "Japan In Depth"
+   },
+   {
+    "type": "removed",
+    "id": 4521,
+    "name": "South African Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 5034,
+    "name": "Nepal & Bhutan Highlights"
+   },
+   {
+    "type": "removed",
+    "id": 5547,
+    "name": "India & Bhutan Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 6321,
+    "name": "Philippines Tropical Island Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 6336,
+    "name": "Las Vegas Fly & Stay Treasure Island"
+   },
+   {
+    "type": "removed",
+    "id": 6347,
+    "name": "Gems of Italy & The Greek Islands Cruise"
+   },
+   {
+    "type": "removed",
+    "id": 5837,
+    "name": "Best of Sardinia & Sicily"
+   },
+   {
+    "type": "removed",
+    "id": 6358,
+    "name": "Antarctica & Chilean Patagonia Cruise"
+   },
+   {
+    "type": "removed",
+    "id": 5846,
+    "name": "Philippines Island Adventure"
+   },
+   {
+    "type": "removed",
+    "id": 5080,
+    "name": "Opulent India"
+   },
+   {
+    "type": "removed",
+    "id": 6111,
+    "name": "Best of the Stans"
+   },
+   {
+    "type": "removed",
+    "id": 6373,
+    "name": "Botswana Wild Camping & Victoria Falls"
+   },
+   {
+    "type": "removed",
+    "id": 5862,
+    "name": "Best of Borneo"
+   },
+   {
+    "type": "removed",
+    "id": 6389,
+    "name": "Sri Lankan Wildlife & Adventure"
+   },
+   {
+    "type": "removed",
+    "id": 6390,
+    "name": "5-Star Highlights of India"
+   },
+   {
+    "type": "removed",
+    "id": 6391,
+    "name": "Italian Food & Wine"
+   },
+   {
+    "type": "removed",
+    "id": 6392,
+    "name": "Highlights of Italy & France"
+   },
+   {
+    "type": "removed",
+    "id": 6393,
+    "name": "Kruger National Park & Mozambique"
+   },
+   {
+    "type": "removed",
+    "id": 6399,
+    "name": "Highlights of South Africa"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6199,
+    "name": "Marvels of Europe for 2",
+    "from": "20 Feb - 11 Oct 2027",
+    "to": "3 Mar - 11 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5701,
+    "name": "Highlights of Vietnam",
+    "from": "1 Mar - 18 Dec 2027",
+    "to": "3 Mar - 18 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5836,
+    "name": "Japan Discovery",
+    "from": "8 Feb - 8 Dec 2027",
+    "to": "15 Feb - 8 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6348,
+    "name": "NZ South Island Discovery",
+    "from": "2 Mar - 13 Apr 2027",
+    "to": "16 Mar - 13 Apr 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6365,
+    "name": "Heart of China",
+    "from": "10 May 2027 - 5 Jun 2028",
+    "to": "18 Mar 2027 - 5 Jun 2028"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5887,
+    "name": "Vietnam Mountain Discovery",
+    "from": "1 Mar - 15 Dec 2027",
+    "to": "17 Feb - 15 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5898,
+    "name": "India & Sri Lanka Discovery",
+    "from": "2 Mar - 7 Dec 2027",
+    "to": "9 Mar - 7 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5921,
+    "name": "Taste of Italy for 2",
+    "from": "11 Mar - 11 Nov 2027",
+    "to": "15 Apr - 11 Nov 2027"
    }
   ]
  }
