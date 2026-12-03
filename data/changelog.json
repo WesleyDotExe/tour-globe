@@ -1,13 +1,5 @@
 [
  {
-  "run": "2026-09-22T20:33:45+00:00",
-  "mode": "full",
-  "listed": 216,
-  "new": 1,
-  "parsed": 216,
-  "events": []
- },
- {
   "run": "2026-10-04T22:10:38+00:00",
   "mode": "full",
   "listed": 220,
@@ -5936,6 +5928,256 @@
     "name": "Taste of Italy for 2",
     "from": "11 Mar - 11 Nov 2027",
     "to": "15 Apr - 11 Nov 2027"
+   }
+  ]
+ },
+ {
+  "run": "2026-12-03T18:00:24+00:00",
+  "mode": "prices",
+  "listed": 175,
+  "new": 18,
+  "parsed": 18,
+  "events": [
+   {
+    "type": "new",
+    "id": 5896,
+    "name": "Incredible India for 2",
+    "price": 3999
+   },
+   {
+    "type": "new",
+    "id": 6283,
+    "name": "Nashville to New Orleans",
+    "price": 5999
+   },
+   {
+    "type": "new",
+    "id": 6284,
+    "name": "Yellowstone & America's West",
+    "price": 5999
+   },
+   {
+    "type": "new",
+    "id": 6412,
+    "name": "Unforgettable Top End Adventure",
+    "price": 3499
+   },
+   {
+    "type": "new",
+    "id": 6158,
+    "name": "Japan Cherry Blossoms",
+    "price": 3499
+   },
+   {
+    "type": "new",
+    "id": 5902,
+    "name": "India’s Ancient Heritage",
+    "price": 3099
+   },
+   {
+    "type": "new",
+    "id": 5922,
+    "name": "Luxury Egypt for 2",
+    "price": 13199
+   },
+   {
+    "type": "new",
+    "id": 6435,
+    "name": "All-Inclusive Antarctica Cruise",
+    "price": 8999
+   },
+   {
+    "type": "new",
+    "id": 5034,
+    "name": "Nepal & Bhutan Highlights",
+    "price": 5999
+   },
+   {
+    "type": "new",
+    "id": 4912,
+    "name": "India, Nepal & Sri Lanka",
+    "price": 4899
+   },
+   {
+    "type": "new",
+    "id": 5428,
+    "name": "Grand Egypt & The Nile",
+    "price": 5999
+   },
+   {
+    "type": "new",
+    "id": 6347,
+    "name": "Gems of Italy & The Greek Islands Cruise",
+    "price": 5499
+   },
+   {
+    "type": "new",
+    "id": 5708,
+    "name": "Italian Alps & Christmas Markets",
+    "price": 6199
+   },
+   {
+    "type": "new",
+    "id": 5837,
+    "name": "Best of Sardinia & Sicily",
+    "price": 8299
+   },
+   {
+    "type": "new",
+    "id": 6358,
+    "name": "Antarctica & Chilean Patagonia Cruise",
+    "price": 24999
+   },
+   {
+    "type": "new",
+    "id": 5862,
+    "name": "Best of Borneo",
+    "price": 2499
+   },
+   {
+    "type": "new",
+    "id": 6392,
+    "name": "Highlights of Italy & France",
+    "price": 5499
+   },
+   {
+    "type": "new",
+    "id": 6399,
+    "name": "Highlights of South Africa",
+    "price": 2899
+   },
+   {
+    "type": "removed",
+    "id": 6209,
+    "name": "Egypt & the Greek Islands"
+   },
+   {
+    "type": "removed",
+    "id": 5575,
+    "name": "India's Sacred Wild"
+   },
+   {
+    "type": "removed",
+    "id": 5645,
+    "name": "Grand South Africa"
+   },
+   {
+    "type": "removed",
+    "id": 6289,
+    "name": "Iconic Italy"
+   },
+   {
+    "type": "removed",
+    "id": 6099,
+    "name": "Treasures of Egypt & Oman"
+   },
+   {
+    "type": "removed",
+    "id": 6182,
+    "name": "African Safari & Luxury Rail"
+   },
+   {
+    "type": "removed",
+    "id": 6055,
+    "name": "Tanzania & Zanzibar Island"
+   },
+   {
+    "type": "removed",
+    "id": 5802,
+    "name": "Annapurna Base Camp"
+   },
+   {
+    "type": "removed",
+    "id": 4601,
+    "name": "SA's Vineyards by eBike"
+   },
+   {
+    "type": "removed",
+    "id": 6130,
+    "name": "Highlights of Antarctica"
+   },
+   {
+    "type": "removed",
+    "id": 6195,
+    "name": "Antarctica, South Georgia & Falklands"
+   },
+   {
+    "type": "removed",
+    "id": 6265,
+    "name": "India Colours Festival 2027"
+   },
+   {
+    "type": "removed",
+    "id": 5626,
+    "name": "Southern Japan Discovery"
+   },
+   {
+    "type": "removed",
+    "id": 5886,
+    "name": "Premium Nepal Explorer"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6348,
+    "name": "NZ South Island Discovery",
+    "from": "16 Mar - 13 Apr 2027",
+    "to": "2 Mar - 13 Apr 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6359,
+    "name": "Secrets of China's Yunnan",
+    "from": "3 Mar - 9 Nov 2027",
+    "to": "14 Mar - 9 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 6363,
+    "name": "Warriors of China",
+    "from": "22 Mar - 20 Nov 2027",
+    "to": "17 Mar - 20 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5863,
+    "name": "Vietnam for 2",
+    "from": "24 Feb - 21 Dec 2027",
+    "to": "1 Mar - 21 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5395,
+    "name": "Luxury Sri Lanka & Maldives",
+    "from": "23 Feb - 12 Oct 2027",
+    "to": "2 Mar - 12 Oct 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5921,
+    "name": "Taste of Italy for 2",
+    "from": "15 Apr - 11 Nov 2027",
+    "to": "6 May - 11 Nov 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5448,
+    "name": "Ultimate India",
+    "from": "10 Feb - 22 Dec 2027",
+    "to": "24 Feb - 22 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 4581,
+    "name": "India, Sri Lanka & Maldives",
+    "from": "16 Feb - 21 Dec 2027",
+    "to": "9 Mar - 21 Dec 2027"
+   },
+   {
+    "type": "dates_changed",
+    "id": 5619,
+    "name": "Ultimate South American Adventure",
+    "from": "12 Apr - 25 Nov 2027",
+    "to": "15 Apr - 25 Nov 2027"
    }
   ]
  }
